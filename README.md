@@ -14,7 +14,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-! [Screenshot](/Users/bridgetforness/Documents/GitHub/QR-code-component/images/screenshot.png)
+[Screenshot](images/screenshot.png)
 
 ## My process
 
